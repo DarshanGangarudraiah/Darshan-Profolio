@@ -16,7 +16,7 @@ export default function About() {
           <div className="flex-1">
             <h2 className="text-primary font-mono text-sm tracking-widest mb-2">01. / WHO AM I</h2>
             <h3 className="text-4xl md:text-5xl font-orbitron font-bold mb-8">
-              ENGINEER. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-300">INNOVATOR.</span> LEADER.
+              ENGINEER. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-300">INNOVATOR.</span>
             </h3>
             
             <div className="prose prose-invert max-w-none font-rajdhani text-lg text-muted-foreground">
