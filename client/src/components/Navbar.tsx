@@ -45,7 +45,9 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/resume.pdf"
+            href="https://drive.google.com/drive/folders/1ja3SytJEiQcJlIB7TQVglhpIZuXqZ5lX?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
             className="px-4 py-2 border border-primary text-primary hover:bg-primary hover:text-background transition-all font-rajdhani font-bold uppercase text-sm tracking-widest rounded-sm"
           >
             Resume
@@ -90,7 +92,9 @@ export default function Navbar() {
                 </a>
               </div>
               <a
-                href="/resume.pdf"
+                href="https://drive.google.com/drive/folders/1ja3SytJEiQcJlIB7TQVglhpIZuXqZ5lX?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="px-6 py-2 border border-primary text-primary hover:bg-primary hover:text-background transition-all font-rajdhani font-bold uppercase tracking-widest"
               >
                 Download Resume

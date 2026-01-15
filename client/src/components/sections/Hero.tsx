@@ -81,7 +81,9 @@ export default function Hero() {
           </a>
 
           <a
-            href="/resume.pdf"
+            href="https://drive.google.com/drive/folders/1ja3SytJEiQcJlIB7TQVglhpIZuXqZ5lX?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group px-8 py-3 border border-foreground/20 hover:border-primary text-foreground hover:text-primary font-bold font-rajdhani text-lg uppercase tracking-widest transition-all rounded-sm flex items-center justify-center gap-2 bg-background/50 backdrop-blur-sm"
           >
             <Download size={18} /> Resume
