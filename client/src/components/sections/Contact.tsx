@@ -63,8 +63,7 @@ export default function Contact() {
       {/* Footer */}
       <div className="mt-20 py-8 border-t border-white/10 text-center">
         <p className="font-mono text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Darshan G. All rights reserved. <br />
-          Designed & Built with <span className="text-primary">⚡</span>
+          © {new Date().getFullYear()} Darshan G. All rights reserved.
         </p>
       </div>
     </section>
