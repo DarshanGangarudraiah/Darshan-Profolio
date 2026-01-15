@@ -1,0 +1,161 @@
+Act as a senior creative web developer + UX designer.
+
+Build a modern, highly interactive, single-page portfolio website for an Electrical & Electronics Engineering (EEE) student named Darshan G.
+
+GOAL:
+Create a standout portfolio that blends:
+• Electrical Engineering
+• Embedded Systems & IoT
+• EV & Power Electronics
+• Web Development
+• Formula F1 & Technology enthusiasm
+
+TARGET FEEL:
+Futuristic • Clean • Technical • Engineer-first • Startup-ready • Recruiter-friendly
+
+TECH STACK:
+HTML5, CSS3, JavaScript (no frameworks unless absolutely required)
+Optional: GSAP / Framer Motion–style animations (pure JS alternatives preferred)
+
+COLOR THEME IDEAS:
+• Dark mode default
+• Electric Blue + Neon Cyan accents
+• Subtle grid / circuit-board background
+• Smooth glowing hover effects
+
+--------------------------------
+WEBSITE STRUCTURE
+--------------------------------
+
+1️⃣ HERO SECTION (First Impression)
+• Name: Darshan G
+• Title (animated typing effect):
+  "Electrical Engineer | Embedded Systems | EV & IoT Innovator"
+• Short tagline:
+  "Designing intelligent electrical systems powered by innovation."
+• CTA buttons:
+  [View Projects] [Download Resume] [Contact Me]
+
+Add animated SVG lines resembling electric signals or PCB traces.
+
+--------------------------------
+
+2️⃣ ABOUT ME (Engineer Storytelling)
+Present Darshan as:
+• B.E. EEE student from RNS Institute of Technology
+• Passionate about modern technology, EVs, IoT, and Formula F1
+• Fast learner, problem solver, team leader
+
+Use a timeline-style or card-based layout.
+
+--------------------------------
+
+3️⃣ SKILLS SECTION (Visual & Interactive)
+Group skills into animated cards:
+
+⚡ Core Electrical:
+• Electric Circuit Analysis
+• Power Transmission
+• Electrical Drives (visual meter animation)
+
+🤖 Embedded & IoT:
+• Arduino UNO
+• ESP8266
+• GSM
+• Signal Transmission
+
+💻 Programming & Web:
+• Python
+• C
+• HTML, CSS, JavaScript
+
+📊 Project Management:
+• Agile
+• PMI Methodology
+• Stakeholder Management
+• Leadership
+
+Add hover animations and progress indicators.
+
+--------------------------------
+
+4️⃣ PROJECTS (MAIN HIGHLIGHT SECTION)
+Each project displayed as a premium project card with modal expansion.
+
+Projects to include:
+
+🔹 Low-Cost Multipurpose Agriculture EV
+• Role: Lead Designer
+• BLDC Motors
+• ESP8266 control logic
+• EV architecture
+• Sustainable agriculture focus
+
+🔹 GSM Based Prepaid Energy Meter
+• Arduino + GSM
+• Smart energy management
+• Prepaid billing concept
+
+🔹 Health Advisor Website
+• HTML, CSS, JS
+• Live project link button
+
+🔹 Wireless Power Light Array
+• IC 555 Timer
+• Wireless power transmission concept
+
+Each card:
+• Icon
+• Tech stack badges
+• Expandable description
+• Engineering-focused explanation
+
+--------------------------------
+
+5️⃣ CERTIFICATIONS & LEADERSHIP
+• Project Management Certification (97.08%)
+• Design team head – Sports Club & Chiranuthana Club
+• Sponsorship committee experience
+
+Use achievement-style cards.
+
+--------------------------------
+
+6️⃣ INTERESTS (Personality Section)
+Show icons + subtle animations:
+• Formula F1 🏎️
+• Cricket 🏏
+• Dancing 💃
+• Technology News ⚡
+
+--------------------------------
+
+7️⃣ CONTACT SECTION
+Include:
+• Email
+• Phone
+• LinkedIn
+• GitHub
+• Location: Bengaluru, India
+
+Add a clean contact form UI (no backend required).
+
+--------------------------------
+
+BONUS FEATURES (If possible):
+• Smooth scrolling
+• Scroll-based reveal animations
+• Micro-interactions on buttons
+• Page loads like a premium tech startup site
+• Resume download button
+• Mobile responsive
+
+--------------------------------
+
+DELIVERABLE:
+Provide complete, clean, well-commented HTML, CSS, and JavaScript files.
+Focus on readability, performance, and visual polish.
+
+This portfolio should make recruiters think:
+"This engineer understands both hardware and software."
+
