@@ -2,12 +2,6 @@ import { motion } from "framer-motion";
 import { User, Cpu, Zap, Activity } from "lucide-react";
 
 export default function About() {
-  const stats = [
-    { label: "CGPA", value: "8.5+", icon: <Activity className="text-primary" /> },
-    { label: "Projects", value: "10+", icon: <Cpu className="text-primary" /> },
-    { label: "Experience", value: "Fresh", icon: <Zap className="text-primary" /> },
-  ];
-
   return (
     <section id="about" className="py-20 md:py-32 bg-background relative overflow-hidden">
       <div className="container mx-auto px-6">
@@ -38,18 +32,6 @@ export default function About() {
               <p>
                 A fast learner and a natural team leader, I believe in engineering that impacts the real world—cleaner, smarter, and faster.
               </p>
-            </div>
-
-            <div className="grid grid-cols-3 gap-6 mt-12 border-t border-white/10 pt-8">
-              {stats.map((stat, index) => (
-                <div key={index} className="text-center md:text-left">
-                  <div className="flex items-center justify-center md:justify-start gap-2 mb-1">
-                    {stat.icon}
-                    <span className="text-3xl font-orbitron font-bold text-white">{stat.value}</span>
-                  </div>
-                  <span className="text-sm font-mono text-muted-foreground uppercase tracking-wider">{stat.label}</span>
-                </div>
-              ))}
             </div>
           </div>
 
