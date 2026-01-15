@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Zap, Cpu, Code, Users } from "lucide-react";
+import { Zap, Cpu, Code, Users, Radio, Cog, Terminal, Layout, Layers, Target, Briefcase } from "lucide-react";
 import { SiPython, SiC, SiHtml5, SiCss3, SiJavascript, SiArduino } from "react-icons/si";
 
 export default function Skills() {
@@ -8,10 +8,10 @@ export default function Skills() {
       title: "Core Electrical",
       icon: <Zap className="text-yellow-400" size={32} />,
       skills: [
-        { name: "Circuit Analysis", level: 90 },
-        { name: "Power Transmission", level: 85 },
-        { name: "Electrical Drives", level: 80 },
-        { name: "Power Electronics", level: 75 },
+        { name: "Circuit Analysis", icon: <Radio size={16} /> },
+        { name: "Power Transmission", icon: <Zap size={16} /> },
+        { name: "Electrical Drives", icon: <Cog size={16} /> },
+        { name: "Power Electronics", icon: <Cpu size={16} /> },
       ],
       color: "border-yellow-400/50",
     },
@@ -19,10 +19,10 @@ export default function Skills() {
       title: "Embedded & IoT",
       icon: <Cpu className="text-blue-400" size={32} />,
       skills: [
-        { name: "Arduino UNO", level: 95 },
-        { name: "ESP8266 / NodeMCU", level: 90 },
-        { name: "GSM Modules", level: 85 },
-        { name: "Signal Transmission", level: 80 },
+        { name: "Arduino UNO", icon: <SiArduino size={16} /> },
+        { name: "ESP8266 / NodeMCU", icon: <Radio size={16} /> },
+        { name: "GSM Modules", icon: <Radio size={16} /> },
+        { name: "Signal Transmission", icon: <Zap size={16} /> },
       ],
       color: "border-blue-400/50",
     },
@@ -30,10 +30,10 @@ export default function Skills() {
       title: "Programming & Web",
       icon: <Code className="text-green-400" size={32} />,
       skills: [
-        { name: "Python", level: 85 },
-        { name: "C Programming", level: 80 },
-        { name: "HTML5 / CSS3", level: 90 },
-        { name: "JavaScript", level: 75 },
+        { name: "Python", icon: <SiPython size={16} /> },
+        { name: "C Programming", icon: <SiC size={16} /> },
+        { name: "HTML5 / CSS3", icon: <Layout size={16} /> },
+        { name: "JavaScript", icon: <SiJavascript size={16} /> },
       ],
       color: "border-green-400/50",
     },
@@ -41,10 +41,10 @@ export default function Skills() {
       title: "Management",
       icon: <Users className="text-purple-400" size={32} />,
       skills: [
-        { name: "Agile Methodology", level: 80 },
-        { name: "Project Management", level: 85 },
-        { name: "Team Leadership", level: 95 },
-        { name: "Stakeholder Mgmt", level: 75 },
+        { name: "Agile Methodology", icon: <Target size={16} /> },
+        { name: "Project Management", icon: <Briefcase size={16} /> },
+        { name: "Team Leadership", icon: <Users size={16} /> },
+        { name: "Stakeholder Mgmt", icon: <Layers size={16} /> },
       ],
       color: "border-purple-400/50",
     },
@@ -96,21 +96,15 @@ export default function Skills() {
                 <h4 className="font-orbitron font-bold text-lg">{category.title}</h4>
               </div>
 
-              <div className="space-y-4">
+              <div className="flex flex-col gap-3">
                 {category.skills.map((skill, sIdx) => (
-                  <div key={sIdx}>
-                    <div className="flex justify-between mb-1">
-                      <span className="font-rajdhani font-medium text-muted-foreground">{skill.name}</span>
-                      <span className="font-mono text-xs text-primary">{skill.level}%</span>
+                  <div key={sIdx} className="flex items-center gap-3 p-2 rounded-md bg-white/5 border border-transparent hover:border-primary/30 transition-all group/skill">
+                    <div className="text-primary opacity-70 group-hover/skill:opacity-100 transition-opacity">
+                      {skill.icon}
                     </div>
-                    <div className="h-1.5 w-full bg-white/5 rounded-full overflow-hidden">
-                      <motion.div
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${skill.level}%` }}
-                        transition={{ duration: 1, delay: 0.5 }}
-                        className="h-full bg-primary/70 rounded-full"
-                      />
-                    </div>
+                    <span className="font-rajdhani font-medium text-muted-foreground group-hover/skill:text-white transition-colors">
+                      {skill.name}
+                    </span>
                   </div>
                 ))}
               </div>
@@ -131,3 +125,4 @@ export default function Skills() {
     </section>
   );
 }
+
