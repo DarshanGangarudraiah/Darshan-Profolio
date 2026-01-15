@@ -29,7 +29,7 @@ export default function Contact() {
                 <Mail />
               </div>
               <p className="text-sm text-muted-foreground font-mono mb-1">Email</p>
-              <a href="mailto:darshan.g@example.com" className="font-bold hover:text-primary transition-colors block">darshan.g@example.com</a>
+              <a href="mailto:darshangangarudraiah@gmail.com" className="font-bold hover:text-primary transition-colors block">darshangangarudraiah@gmail.com</a>
             </div>
 
             <div className="bg-card/30 backdrop-blur-sm border border-white/10 p-6 rounded-xl text-center group hover:border-primary/50 transition-colors">
@@ -37,7 +37,7 @@ export default function Contact() {
                 <Phone />
               </div>
               <p className="text-sm text-muted-foreground font-mono mb-1">Phone</p>
-              <a href="tel:+919876543210" className="font-bold hover:text-primary transition-colors block">+91 98765 43210</a>
+              <a href="tel:+918197230355" className="font-bold hover:text-primary transition-colors block">+91 81972 30355</a>
             </div>
 
             <div className="bg-card/30 backdrop-blur-sm border border-white/10 p-6 rounded-xl text-center group hover:border-primary/50 transition-colors">
