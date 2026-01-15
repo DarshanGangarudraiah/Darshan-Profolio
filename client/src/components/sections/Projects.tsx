@@ -40,7 +40,8 @@ export default function Projects() {
       fullDesc: "A responsive web application helping users track basic health metrics. Features include BMI calculation, calorie tracking, and general health tips. Built with vanilla HTML, CSS, and JavaScript to ensure maximum performance and accessibility.",
       tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
       icon: <Activity className="text-red-400" size={32} />,
-      link: "#",
+      link: "https://darshangangarudraiah.github.io/Health-advisor/",
+      github: "https://github.com/DarshanGangarudraiah/Health-advisor",
       color: "border-red-500/50",
       gradient: "from-red-500/20 to-transparent",
     },
@@ -139,13 +140,17 @@ export default function Projects() {
 
                   <div className="flex gap-4 pt-4">
                      {project.link && (
-                       <Button className="font-rajdhani font-bold">
-                         <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
-                       </Button>
+                       <a href={project.link} target="_blank" rel="noopener noreferrer">
+                         <Button className="font-rajdhani font-bold">
+                           <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
+                         </Button>
+                       </a>
                      )}
-                     <Button variant="outline" className="font-rajdhani font-bold border-primary/50 text-primary hover:bg-primary/10">
-                       <Github className="mr-2 h-4 w-4" /> View Code
-                     </Button>
+                     <a href={project.github || "https://github.com/DarshanGangarudraiah"} target="_blank" rel="noopener noreferrer">
+                       <Button variant="outline" className="font-rajdhani font-bold border-primary/50 text-primary hover:bg-primary/10">
+                         <Github className="mr-2 h-4 w-4" /> View Code
+                       </Button>
+                     </a>
                   </div>
                 </div>
               </DialogContent>
