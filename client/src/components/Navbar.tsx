@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "wouter";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Linkedin, Github } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function Navbar() {
@@ -81,6 +81,14 @@ export default function Navbar() {
                   {link.name}
                 </a>
               ))}
+              <div className="flex gap-4 pb-2">
+                <a href="https://www.linkedin.com/in/darshan-g-86ab54260" target="_blank" rel="noopener noreferrer" className="p-3 border border-white/10 rounded-full text-primary hover:bg-primary/10">
+                  <Linkedin size={20} />
+                </a>
+                <a href="https://github.com/DarshanGangarudraiah" target="_blank" rel="noopener noreferrer" className="p-3 border border-white/10 rounded-full text-primary hover:bg-primary/10">
+                  <Github size={20} />
+                </a>
+              </div>
               <a
                 href="/resume.pdf"
                 className="px-6 py-2 border border-primary text-primary hover:bg-primary hover:text-background transition-all font-rajdhani font-bold uppercase tracking-widest"

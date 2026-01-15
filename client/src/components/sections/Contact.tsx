@@ -50,10 +50,10 @@ export default function Contact() {
           </div>
 
           <div className="flex justify-center gap-6 mt-12">
-            <a href="#" className="p-4 border border-white/20 rounded-full hover:bg-primary hover:text-background hover:border-primary transition-all group">
+            <a href="https://www.linkedin.com/in/darshan-g-86ab54260" target="_blank" rel="noopener noreferrer" className="p-4 border border-white/20 rounded-full hover:bg-primary hover:text-background hover:border-primary transition-all group">
               <Linkedin className="group-hover:scale-110 transition-transform" />
             </a>
-            <a href="#" className="p-4 border border-white/20 rounded-full hover:bg-primary hover:text-background hover:border-primary transition-all group">
+            <a href="https://github.com/DarshanGangarudraiah" target="_blank" rel="noopener noreferrer" className="p-4 border border-white/20 rounded-full hover:bg-primary hover:text-background hover:border-primary transition-all group">
               <Github className="group-hover:scale-110 transition-transform" />
             </a>
           </div>
